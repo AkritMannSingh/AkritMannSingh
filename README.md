@@ -1,4 +1,3 @@
- # 👋Hi there, I'm Akrit Mann Singh
 
 
 <div align="center">
@@ -62,7 +61,6 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=AkritMannSingh&theme=tokyonight&hide_border=true&refresh=22)
 
-![Metrics](/github-metrics.svg)
 
 <div align="center">
 
