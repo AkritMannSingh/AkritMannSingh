@@ -4,7 +4,7 @@
 <div align="center">
 <h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=👋+Hello+Everyone!+I'm+Akrit+M.+S.;&size=19.5">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=👋+Hello+Everyone!+I'm+Akrit+M.+S.;&size=19">
   </a>
 </h1>
 
@@ -58,11 +58,9 @@
 ‎  
 ‎![Akrit's Stats](https://github-readme-stats.vercel.app/api?username=AkritMannSingh&show_icons=true&theme=radical&hide_border=true&refresh=19)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&refresh=5)
-
 ![GitHub Streak](https://streak-stats.demolab.com/?user=AkritMannSingh&theme=tokyonight&hide_border=true&refresh=22)
 
-![Snake](https://github.com/AkritMannSingh/AkritMannSingh/blob/output/github-contribution-grid-snake.svg&refresh=2)
+![Metrics](/github-metrics.svg)
 
 <div align="center">
 
