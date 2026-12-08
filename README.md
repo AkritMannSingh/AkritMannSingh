@@ -1,5 +1,4 @@
 
-
 <div align="center">
 <h1>
   <a href="https://git.io/typing-svg">
@@ -31,10 +30,10 @@
 
 <div align="center">
   <a href="https://github.com/AkritMannSingh?tab=followers">
-    <img src="https://img.shields.io/github/followers/AkritMannSinghstyle=for-the-badge&logo=github&label=Followers&color=1a1b26&logoColor=bb9af7&labelColor=1a1b26&border_radius=20" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/AkritMannSinghstyle=for-the-badge&logo=github&label=Followers&color=1a1b26&logoColor=bb9af7&labelColor=1a1b26&border_radius=20" alt="Followers"/>
   </a>
   &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=AkritMannSingh&style=for-the-badge&label=Profile+Views&color=1a1b26&labelColor=1a1b26&logoColor=73daca" alt="Profile Views" style="border-radius: 20px;" />
+  <img src="https://komarev.com/ghpvc/?username=AkritMannSingh&style=for-the-badge&label=Profile+Views&color=1a1b26&labelColor=1a1b26&logoColor=73daca" alt="Profile Views" style="border-radius: 20px;"/>
 </div>
 
 <br>
@@ -43,8 +42,6 @@
   <a href="https://github.com/AkritMannSingh">
     <img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7&border_radius=20" alt="GitHub" />
  
-  <br><br>
-
   <a href="mailto:[businessakrit1@gmail.com]">
     <img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=7dcfff&border_radius=20" alt="Email" />
   </a>
@@ -67,7 +64,7 @@
       </td>
       <td align="right" style="padding-right: 20px;">
         <p style="margin: 0; font-family: monospace; color: #9ece6a; font-size: 12px;">
-          [██████░░░░] 60% Complete
+          ██████░░░░ 60% Complete
         </p>
       </td>
     </tr>
@@ -118,7 +115,6 @@
 
 <div align="center">
 
-## 📊 GitHub Timeline Analysis
 
 <div align="center" style="margin-bottom: 25px;">
   <h2 style="color: #ffffff; font-family: sans-serif; margin: 0; letter-spacing: 1px;">
@@ -145,33 +141,29 @@
 <div align="center">
   <table style="border-collapse: separate; border-spacing: 15px; max-width: 850px; width: 100%;">
     <tr>
-      <!-- Top Left: Total Commits -->
       <td width="50%" style="background: linear-gradient(135deg, #161b22, #0d1117); border: 1px solid #30363d; border-left: 4px solid #2ea043; border-radius: 12px; padding: 20px;">
         <p style="margin: 0; font-family: sans-serif; color: #8b949e; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;">Total Contributions</p>
         <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">[XX]</p>
         <p style="margin: 5px 0 0 0; font-family: monospace; color: #3fb950; font-size: 12px;">↗ last 365 days</p>
       </td>
-      
-      <!-- Top Right: Current Streak -->
+     
       <td width="50%" style="background: linear-gradient(135deg, #161b22, #0d1117); border: 1px solid #30363d; border-left: 4px solid #58a6ff; border-radius: 12px; padding: 20px;">
         <p style="margin: 0; font-family: sans-serif; color: #8b949e; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;">Active Streak</p>
-        <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">[X] <span style="font-size: 16px; color: #8b949e;">days</span></p>
+        <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">551 <span style="font-size: 16px; color: #8b949e;">days</span></p>
         <p style="margin: 5px 0 0 0; font-family: monospace; color: #58a6ff; font-size: 12px;">● currently active</p>
       </td>
     </tr>
     <tr>
-      <!-- Bottom Left: Longest Streak -->
       <td width="50%" style="background: linear-gradient(135deg, #161b22, #0d1117); border: 1px solid #30363d; border-left: 4px solid #d2a8ff; border-radius: 12px; padding: 20px;">
         <p style="margin: 0; font-family: sans-serif; color: #8b949e; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;">Peak Streak</p>
-        <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">[Y] <span style="font-size: 16px; color: #8b949e;">days</span></p>
+        <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">27 <span style="font-size: 16px; color: #8b949e;">days</span></p>
         <p style="margin: 5px 0 0 0; font-family: monospace; color: #d2a8ff; font-size: 12px;">★ personal record</p>
       </td>
       
-      <!-- Bottom Right: Busiest Day -->
       <td width="50%" style="background: linear-gradient(135deg, #161b22, #0d1117); border: 1px solid #30363d; border-left: 4px solid #f0883e; border-radius: 12px; padding: 20px;">
         <p style="margin: 0; font-family: sans-serif; color: #8b949e; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;">Most Productive</p>
-        <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">[Z] <span style="font-size: 16px; color: #8b949e;">commits</span></p>
-        <p style="margin: 5px 0 0 0; font-family: monospace; color: #f0883e; font-size: 12px;">📅 on [Date]</p>
+        <p style="margin: 10px 0 0 0; font-family: monospace; color: #ffffff; font-size: 32px; font-weight: bold;">30 <span style="font-size: 16px; color: #8b949e;">commits</span></p>
+        <p style="margin: 5px 0 0 0; font-family: monospace; color: #f0883e; font-size: 12px;">📅 on January 21, 2026</p>
       </td>
     </tr>
   </table>
