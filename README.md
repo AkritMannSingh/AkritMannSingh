@@ -105,10 +105,10 @@
 </div>
 
 <div align="center">
-  <h1>
-    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" style="vertical-align: middle; background: white; border-radius: 8px; padding: 5px;" />
+  <h3>
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="30" style="vertical-align: middle; background: white; border-radius: 8px; padding: 5px; color: tokyonight;" />
     GitHub Stats
-  </h1>
+  </h3>
 
  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&text_color=3FB950&langs_count=6" width="100%" alt="Top Languages">
 
