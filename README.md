@@ -30,7 +30,7 @@
 
 <div align="center">
   <a href="https://github.com/AkritMannSingh?tab=followers">
-    <img src="https://img.shields.io/github/followers/AkritMannSinghstyle=for-the-badge&logo=github&label=Followers&color=1a1b26&logoColor=bb9af7&labelColor=1a1b26&border_radius=20" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/AkritMannSinghstyle=for-the-badge&logo=github&label=Followers&color=1a1b26&logoColor=bb9af7&labelColor=1a1b26&border_radius=20" alt="Followers">
   </a>
   &nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=AkritMannSingh&style=for-the-badge&label=Profile+Views&color=1a1b26&labelColor=1a1b26&logoColor=73daca" alt="Profile Views" style="border-radius: 20px;"/>
@@ -109,13 +109,11 @@
     <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" style="vertical-align: middle; background: white; border-radius: 8px; padding: 5px;" />
     GitHub Stats
   </h1>
-</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
-</p>
+ <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&text_color=3FB950&langs_count=6" width="100%" alt="Top Languages">
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=AkritMannSingh&theme=tokyonight&hide_border=true&refresh=22)
+</div>
 
 <br>
 <div align="center" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 20px; max-width: 800px; margin: 0 auto;">
@@ -123,8 +121,6 @@
 </div>
 
 <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&text_color=3FB950&langs_count=6" width="100%" alt="Top Languages" />
-
 </div>
 
 
@@ -141,11 +137,7 @@
 
 <div style="background-color: #0d1117; border: 1px solid #238636; border-radius: 16px; padding: 20px; max-width: 850px; margin: 0 auto 20px auto; box-shadow: 0 0 20px rgba(46, 160, 67, 0.15);">
   
-  <div style="display: flex; justify-content: space-between; font-family: monospace; font-size: 13px; margin-bottom: 15px; border-bottom: 1px solid #30363d; padding-bottom: 10px;">
-    <span style="color: #8b949e;"><span style="color: #2ea043;">AkritMannSingh</span>"</span>
-    <span style="color: #2ea043;">● LIVE DATA</span>
-  </div>
-
+  
   <div align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AkritMannSingh&theme=github_dark&hide_border=true&bg_color=0d1117" width="100%" alt="Contribution Graph" />
   </div>
