@@ -104,15 +104,6 @@
 
 </div>
 
-![Akrit's Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AkritMannSingh&theme=tokyonight&refresh=22)
-‎  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
-</p>
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=AkritMannSingh&theme=tokyonight&hide_border=true&refresh=22)
-
-<!-- ================= SECTION HEADER ================= -->
 <div align="center">
   <h1>
     <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" style="vertical-align: middle; background: white; border-radius: 8px; padding: 5px;" />
@@ -120,27 +111,22 @@
   </h1>
 </div>
 
-<br>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
+</p>
 
-<!-- This uses the demolab streak API -->
-<div align="center" style="background-color: #0d1117; border: 1px solid #1f6feb; border-radius: 10px; padding: 20px; max-width: 800px; margin: 0 auto;">
-  <img src="https://streak-stats.demolab.com?user=AkritMannSingh&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=FF6A00&currStreakNum=8A2BE2&sideNums=58A6FF&currStreakLabel=58A6FF&sideLabels=3FB950&dates=3FB950" width="100%" alt="GitHub Streak" />
-</div>
+![GitHub Streak](https://streak-stats.demolab.com/?user=AkritMannSingh&theme=tokyonight&hide_border=true&refresh=22)
 
 <br>
 <div align="center" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 20px; max-width: 800px; margin: 0 auto;">
-  
   <table width="100%" style="border-collapse: collapse;">
     <tr>
-      <!-- Left side: Detailed Stats -->
       <td width="60%" align="left" style="vertical-align: middle; padding-left: 20px;">
         <h3 style="color: #8A2BE2; font-family: sans-serif; margin-top: 0;">Akrit's GitHub Stats</h3>
-      
       </td>
       
-      <!-- Right side: Grade (B+) -->
       <td width="40%" align="center" style="vertical-align: middle;">
-        <img src="https://github-readme-stats.vercel.app/api?username=AkritMannSingh&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight&bg_color=0D1117&hide_rank=false&rank_icon=github" width="80%" alt="GitHub Rank" />
+        <img src="https://github-readme-stats.vercel.app/api?username=AkritMannSingh&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight&bg_color=0D1117&hide_rank=false&rank_icon=github" width="80%" alt="GitHub Rank"/>
       </td>
     </tr>
   </table>
@@ -152,7 +138,6 @@
   
   <h2 style="color: #58A6FF; font-family: sans-serif; margin-top: 0; margin-bottom: 20px;">Most Used Languages</h2>
   
-  <!-- Language Bar Chart -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&text_color=3FB950&langs_count=6" width="100%" alt="Top Languages" />
 
 </div>
