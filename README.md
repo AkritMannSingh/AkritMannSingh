@@ -119,25 +119,10 @@
 
 <br>
 <div align="center" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 20px; max-width: 800px; margin: 0 auto;">
-  <table width="100%" style="border-collapse: collapse;">
-    <tr>
-      <td width="60%" align="left" style="vertical-align: middle; padding-left: 20px;">
-        <h3 style="color: #8A2BE2; font-family: sans-serif; margin-top: 0;">Akrit's GitHub Stats</h3>
-      </td>
-      
-      <td width="40%" align="center" style="vertical-align: middle;">
-        <img src="https://github-readme-stats.vercel.app/api?username=AkritMannSingh&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight&bg_color=0D1117&hide_rank=false&rank_icon=github" width="80%" alt="GitHub Rank"/>
-      </td>
-    </tr>
-  </table>
-
+ 
 </div>
 
 <br>
-<div align="center" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 20px; max-width: 800px; margin: 0 auto;">
-  
-  <h2 style="color: #58A6FF; font-family: sans-serif; margin-top: 0; margin-bottom: 20px;">Most Used Languages</h2>
-  
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkritMannSingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&text_color=3FB950&langs_count=6" width="100%" alt="Top Languages" />
 
 </div>
@@ -147,9 +132,9 @@
 
 
 <div align="center" style="margin-bottom: 25px;">
-  <h2 style="color: #ffffff; font-family: sans-serif; margin: 0; letter-spacing: 1px;">
+  <h3 style="color: #ffffff; font-family: sans-serif; margin: 0; letter-spacing: 1px;">
     <span style="color: #2ea043;">■</span> SYSTEM TELEMETRY
-  </h2>
+  </h3>
   <p style="color: #8b949e; font-family: monospace; font-size: 12px; margin-top: 5px;">
   </p>
 </div>
@@ -157,12 +142,11 @@
 <div style="background-color: #0d1117; border: 1px solid #238636; border-radius: 16px; padding: 20px; max-width: 850px; margin: 0 auto 20px auto; box-shadow: 0 0 20px rgba(46, 160, 67, 0.15);">
   
   <div style="display: flex; justify-content: space-between; font-family: monospace; font-size: 13px; margin-bottom: 15px; border-bottom: 1px solid #30363d; padding-bottom: 10px;">
-    <span style="color: #8b949e;">> query_user --timeline="1_year" --user="<span style="color: #2ea043;">AkritMannSingh</span>"</span>
+    <span style="color: #8b949e;"><span style="color: #2ea043;">AkritMannSingh</span>"</span>
     <span style="color: #2ea043;">● LIVE DATA</span>
   </div>
 
   <div align="center">
-    <!-- Using a different API parameter to change the look slightly -->
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AkritMannSingh&theme=github_dark&hide_border=true&bg_color=0d1117" width="100%" alt="Contribution Graph" />
   </div>
 </div>
